@@ -1,9 +1,19 @@
 # Lab #4 Documentation
 
-## Project Description
-Team project to develop a console application for a hippodrome (Variant 4).
+# Система управления ипподромом
 
-The project includes a custom UML specification and team development in C with an SQLite database.
+## Описание задачи
+Данный проект представляет собой консольное приложение для автоматизации работы ипподрома. Система позволяет вести учет лошадей, жокеев, проведенных забегов, а также автоматически распределять призовой фонд между победителями. Доступ к функциям разделен между тремя ролями: Управление (Администратор), Жокей и Владелец лошади.
 
-## Links
-- [Code repository](https://github.com/ArolYelizaveta/lab4-hippodrome)
+## Оглавление (Навигация по разделам)
+* Индивидуальные проекты студентов [1](https://github.com/fpmi-tpmp2026/tpmp-gr13a-lab4-orel-sailaubaev/wiki/Orel%E2%80%90ED%E2%80%90task1) и [2](https://github.com/fpmi-tpmp2026/tpmp-gr13a-lab4-orel-sailaubaev/wiki/Sailaubaev%E2%80%90AR)
+* [Глоссарий](ссылка-на-глоссарий)
+* [Функциональные требования](ссылка-на-функц-требования)
+* [Спецификация проекта](ссылка-на-спецификацию)
+* [Дополнительная спецификация](ссылка-на-доп-спецификацию)
+* [Схема базы данных](ссылка-на-схему-бд)
+* [Презентация проекта](ссылка-на-презентацию)
+* [Репозиторий с исходным кодом](ссылка-на-репозиторий)
+
+## Ссылки
+- [Репозиторий с кодом](https://github.com/ArolYelizaveta/lab4-hippodrome)
