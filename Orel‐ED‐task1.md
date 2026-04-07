@@ -1,5 +1,3 @@
-#Individual Project (Ivanov I.I.)
-
 ## Problem Statement (from Lab #3, Option 16 "Book")
 
 **Option 16. "Book"**
